@@ -1,0 +1,1 @@
+google.com, pub-1770766309670119, DIRECT, f08c47fec0942fa0
